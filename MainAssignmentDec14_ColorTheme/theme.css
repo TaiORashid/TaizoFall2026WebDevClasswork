@@ -1,0 +1,28 @@
+/* Default (light) theme colors stored as CSS variables */
+:root {
+    --body_bg: #ffffff;
+    --heading_color: green;
+    --text_color: blue;
+}
+
+/* Dark theme: when body has the dark_mode class, the variables get new values */
+.dark_mode {
+    --body_bg: #000000;
+    --heading_color: lightgreen;
+    --text_color: lightblue;
+}
+
+/* The page uses the variables, so the colors change with the theme */
+body {
+    background-color: var(--body_bg);
+}
+
+h1 {
+    color: var(--heading_color);
+    font-family: Arial, sans-serif;
+}
+
+p, a {
+    color: var(--text_color);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
